@@ -1,0 +1,70 @@
+{
+  "screen": {
+    "w": 1024,
+    "h": 600
+  },
+  "pages": [
+    {
+      "id": "main",
+      "bg": "#121212",
+      "widgets": [
+        {
+          "type": "label",
+          "id": "lbl_title",
+          "x": 60,
+          "y": 40,
+          "w": 500,
+          "h": 60,
+          "text": "ЧИСТАЯ ВОДА — 5 ₽/Л",
+          "fontSize": 32,
+          "color": "#ffffff",
+          "bg": "transparent",
+          "radius": 0,
+          "anim": "none"
+        },
+        {
+          "type": "label",
+          "id": "lbl_sum",
+          "x": 60,
+          "y": 130,
+          "w": 360,
+          "h": 70,
+          "text": "Внесено: 0 ₽",
+          "fontSize": 28,
+          "color": "#4ec9b0",
+          "bg": "#1e1e1e",
+          "radius": 8,
+          "anim": "none"
+        },
+        {
+          "type": "button",
+          "id": "btn_start",
+          "x": 60,
+          "y": 440,
+          "w": 280,
+          "h": 90,
+          "text": "НАЧАТЬ НАЛИВ",
+          "fontSize": 24,
+          "color": "#ffffff",
+          "bg": "#007acc",
+          "radius": 12,
+          "anim": "pulse"
+        },
+        {
+          "type": "qr",
+          "id": "qr_sbp",
+          "x": 680,
+          "y": 140,
+          "w": 240,
+          "h": 240,
+          "text": "https://qr.nspk.ru/",
+          "fontSize": 16,
+          "color": "#000000",
+          "bg": "#ffffff",
+          "radius": 8,
+          "anim": "none"
+        }
+      ]
+    }
+  ]
+}
